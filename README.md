@@ -1,4 +1,6 @@
-📚 Student Result Management System
+
+<img width="1280" height="676" alt="Screenshot 2026-01-16 at 12 21 55 PM" src="https://github.com/user-attachments/assets/1491cefc-c400-4917-8b4f-88379bb1672a" />
+ 📚 Student Result Management System
 
 A simple and interactive web-based Student Result Management System built using HTML, CSS, and JavaScript.
 This project allows users to enter marks for multiple subjects and automatically calculates the Total, Percentage, and Grade using User Defined Functions (UDF) and Switch-Case logic.
